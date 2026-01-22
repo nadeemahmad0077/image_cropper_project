@@ -1,0 +1,64 @@
+.upload-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.drop-zone {
+  border: 2px dashed #555;
+  padding: 22px;
+  border-radius: 10px;
+  text-align: center;
+  color: #cccccc;
+}
+
+.upload-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.preview-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.preview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 740px;
+  width: 100%;
+}
+
+.preview-box {
+  background: #1a1a1a;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.preview-box h4 {
+  margin-bottom: 10px;
+}
+
+.preview-box img {
+  max-width: 100%;
+  max-height: 220px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #000000;
+  margin: auto;
+}
+
+.download-btn {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
